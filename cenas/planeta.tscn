@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dkn6ys530xklu"]
+
+[ext_resource type="Script" uid="uid://cs87kk85b4v8k" path="res://scripts/planeta.gd" id="1_n1ygx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_es2mj"]
+radius = 108.55971
+
+[node name="Area2D" type="Area2D" unique_id=696872872 groups=["planetas"]]
+script = ExtResource("1_n1ygx")
+
+[node name="Planeta" type="Sprite2D" parent="." unique_id=1811181513]
+rotation = 0.050614547
+scale = Vector2(1.3, 1.3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=502998512]
+position = Vector2(0, 6.0000005)
+rotation = 0.05061455
+scale = Vector2(1.2999998, 1.2999998)
+shape = SubResource("CircleShape2D_es2mj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -8,7 +8,11 @@ func _ready() -> void:
 		var popup := molde_cena_popup.instantiate()
 		add_child(popup)
 		popup.estabelecer_titulo("//MISSÃO DE URGÊNCIA")
-		popup.estabelecer_msg("O Sistema Solar está entrando em colapso. Astros estão desaparecendo e chuvas de asteroides são mais frequentes que nunca. A você foi designada a missão de salvar a espécie humana encontrando a saída mais rápida. Pistas dessa saída estão espalhadas pelo espaço, basta navegar para encontrá-las.")
+		popup.estabelecer_msg("Sistemas reativados. Aqui é a IA de bordo: acompanharei sua viagem e traduzirei os sinais que encontrarmos.
+
+O Sistema Solar está entrando em colapso. Astros estão desaparecendo e as chuvas de asteroides são mais frequentes que nunca. A você foi designada a missão de salvar a espécie humana encontrando a saída mais rápida.
+
+Meus registros indicam que essa saída existe, mas ela só se revela a quem seguir as pistas espalhadas pelo espaço, na ordem certa. O primeiro sinal repousa no mundo de ferrugem, onde duas luas pequenas e disformes giram sobre areia vermelha.")
 		popup.estabelecer_texto_botao("Iniciar missão")
 		EstadoJogo.ja_viu_intro = true
 

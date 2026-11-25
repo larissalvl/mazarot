@@ -26,7 +26,11 @@ func _draw():
 			distancia_naveplaneta_minimapa = distancia_naveplaneta_minimapa.normalized() * RAIO
 		
 		var desenho_planeta:= Rect2(centro + distancia_naveplaneta_minimapa - metade_icones, tamanho_icones)
-		draw_texture_rect(planeta.icone_planeta_minimapa, desenho_planeta, false)
+		
+		if planeta.descoberto == false:
+			draw_circle(centro + distancia_naveplaneta_minimapa, metade_icones.x, Color(0.0, 0.208, 0.584, 0.255))
+		else:
+			draw_texture_rect(planeta.icone_planeta_minimapa, desenho_planeta, false)
 	
 	draw_set_transform(centro, nave.rotation, Vector2.ONE)
 	var desenho_nave:= Rect2(-metade_icones, tamanho_icones)
