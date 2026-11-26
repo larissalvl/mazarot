@@ -5,7 +5,7 @@ var velocidade: float
 var direcao: Vector2
 @onready var tamanho = randf_range(0.05, 0.2)
 
-var cena_explosao_asteroide = preload("res://cenas/explosao_asteroide.tscn")
+var cena_explosao_asteroide = preload("res://cenas/animacoes/explosao_asteroide.tscn")
 
 @onready var sol = get_tree().get_first_node_in_group("sol")
 @onready var nave = get_tree().get_first_node_in_group("nave")

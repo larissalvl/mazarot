@@ -1,6 +1,6 @@
 extends Parallax2D
 
-const MOLDE_ESTRELA: PackedScene = preload("res://cenas/estrela.tscn")
+const MOLDE_ESTRELA: PackedScene = preload("res://cenas/galaxia/estrela.tscn")
 var espaco = 2000
 
 

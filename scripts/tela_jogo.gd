@@ -1,7 +1,7 @@
 extends Node2D
 
 var molde_cena_popup := preload("res://cenas/pop_up.tscn")
-var molde_asteroide := preload("res://cenas/asteroids.tscn")
+var molde_asteroide := preload("res://cenas/galaxia/asteroids.tscn")
 
 func _ready() -> void:
 	if EstadoJogo.ja_viu_intro == false:

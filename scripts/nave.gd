@@ -13,9 +13,9 @@ var vida_atual := vida_maxima
 var vivo := true
 signal vida_mudou
 
-var cena_explosao = preload("res://cenas/explosao_nave.tscn")
+var cena_explosao = preload("res://cenas/animacoes/explosao_nave.tscn")
 
-var cena_bala = preload("res://cenas/bala.tscn")
+var cena_bala = preload("res://cenas/jogador/bala.tscn")
 @onready var marca_balas = [$SpriteNave/PontaDireita, $SpriteNave/PontaEsquerda, $SpriteNave/MeioDireita, $SpriteNave/MeioEsquerda, $SpriteNave/CentralDireita, $SpriteNave/CentralEsquerda]
 
 #separa nave do propulsor
