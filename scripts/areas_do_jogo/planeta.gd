@@ -19,7 +19,7 @@ func _ready():
 	if is_earth:
 		descoberto = true
 
-func _on_body_entered(body: Node2D) -> void:
+func _on_body_entered(_body: Node2D) -> void:
 	if is_earth:
 		return
 	else:

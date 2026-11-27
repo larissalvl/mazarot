@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://xkay6drucxv6"]
 
 [ext_resource type="PackedScene" uid="uid://cvpxexmwnwpjf" path="res://cenas/fundo.tscn" id="1_n5k85"]
-[ext_resource type="Script" uid="uid://ce272tvbur00j" path="res://scripts/tela_inicio.gd" id="1_riues"]
+[ext_resource type="Script" uid="uid://ce272tvbur00j" path="res://scripts/telas_gd/tela_inicio.gd" id="1_riues"]
 [ext_resource type="FontFile" uid="uid://clssf5nwpl6rq" path="res://fontes/Drumnik/Commercial/Web/WOFF2/Drumnik-Clean.woff2" id="2_7l52t"]
-[ext_resource type="Texture2D" uid="uid://cholur3l6c78c" path="res://botoes/sair_normal.png" id="5_abycc"]
-[ext_resource type="Texture2D" uid="uid://c3lba335qjlhk" path="res://botoes/sair_pressed.png" id="6_wrh6i"]
-[ext_resource type="Texture2D" uid="uid://dwue2eldb6vyn" path="res://botoes/sair_hover.png" id="7_564gd"]
+[ext_resource type="Texture2D" uid="uid://cholur3l6c78c" path="res://img/botoes/tela_inicial/sair_normal.png" id="5_abycc"]
+[ext_resource type="Texture2D" uid="uid://c3lba335qjlhk" path="res://img/botoes/tela_inicial/sair_pressed.png" id="6_wrh6i"]
+[ext_resource type="Texture2D" uid="uid://dwue2eldb6vyn" path="res://img/botoes/tela_inicial/sair_hover.png" id="7_564gd"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_es2mj"]
 font_size = 280

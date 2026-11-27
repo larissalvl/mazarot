@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c1ej2yb2icocw"]
 
-[ext_resource type="Script" uid="uid://cnajc7chu7lp7" path="res://scripts/zona_perigo.gd" id="1_amyc5"]
+[ext_resource type="Script" uid="uid://cnajc7chu7lp7" path="res://scripts/areas_do_jogo/zona_perigo.gd" id="1_amyc5"]
 
 [sub_resource type="Gradient" id="Gradient_57cd0"]
 colors = PackedColorArray(1, 0.9529412, 0.627451, 1, 1, 0.2, 0, 0)

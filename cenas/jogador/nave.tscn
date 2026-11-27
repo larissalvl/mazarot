@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d1krcvbi30bie"]
 
-[ext_resource type="Script" uid="uid://xdxei8ob88fq" path="res://scripts/nave.gd" id="1_env2g"]
+[ext_resource type="Script" uid="uid://xdxei8ob88fq" path="res://scripts/jogador_gd/nave.gd" id="1_env2g"]
 [ext_resource type="Texture2D" uid="uid://c4w1gm1n2j6im" path="res://sprites/TamanhoTela/NaveSprites/Nave/NaveArmada_0.png" id="2_msymg"]
 [ext_resource type="Texture2D" uid="uid://cps6pt0rdid0m" path="res://sprites/TamanhoTela/NaveSprites/Propulsores/FogoNormal/NaveFogo_0.png" id="3_6lrj1"]
 [ext_resource type="Texture2D" uid="uid://b7n3tp1akee5w" path="res://sprites/TamanhoTela/NaveSprites/Nave/NaveArmada_1.png" id="3_bwnov"]

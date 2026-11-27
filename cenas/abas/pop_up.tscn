@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b5fqq0r1fa4up"]
 
 [ext_resource type="FontFile" uid="uid://b2gfale6q70kd" path="res://fontes/Geist_Pixel/GeistPixel-Regular-VariableFont_ELSH.ttf" id="1_qe6rv"]
-[ext_resource type="Script" uid="uid://tmhib8pakbkt" path="res://scripts/pop_up.gd" id="1_ridsb"]
+[ext_resource type="Script" uid="uid://tmhib8pakbkt" path="res://scripts/abas_gd/pop_up.gd" id="1_ridsb"]
 [ext_resource type="Texture2D" uid="uid://ibgdp54cdmqg" path="res://img/logo/logo Mazarot.png" id="3_dt42r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jxgt8"]

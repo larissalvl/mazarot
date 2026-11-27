@@ -105,7 +105,7 @@ func morrer():
 	visible = false
 	$CollisionShape2D.set_deferred("disabled", true)
 	await explosao.tree_exited
-	get_tree().reload_current_scene()
+	get_tree().change_scene_to_file("res://cenas/telas/tela_gameover.tscn")
 
 func balancar():
 	var tween = create_tween()

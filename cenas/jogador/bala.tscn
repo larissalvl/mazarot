@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://qkusawbr5mbg"]
 
-[ext_resource type="Script" uid="uid://b2uykw4klsute" path="res://scripts/bala.gd" id="1_fq3ty"]
+[ext_resource type="Script" uid="uid://b2uykw4klsute" path="res://scripts/jogador_gd/bala.gd" id="1_fq3ty"]
 [ext_resource type="Texture2D" uid="uid://dpdq1pqpnq6ac" path="res://sprites/TamanhoTela/Tiros/fogo_01.png" id="1_j1eg4"]
 [ext_resource type="Texture2D" uid="uid://cmpb2o1cqhoo6" path="res://sprites/TamanhoTela/Tiros/fogo_02.png" id="2_fq3ty"]
 [ext_resource type="Texture2D" uid="uid://c0foor2cnoaq4" path="res://sprites/TamanhoTela/Tiros/fogo_03.png" id="3_1xpup"]

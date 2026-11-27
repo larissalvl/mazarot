@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dm2xdcuawoghc"]
 
-[ext_resource type="Script" uid="uid://ctdkylvvxxgog" path="res://scripts/explosao_asteroide.gd" id="1_mta4p"]
+[ext_resource type="Script" uid="uid://ctdkylvvxxgog" path="res://scripts/animacoes_gd/explosao_asteroide.gd" id="1_mta4p"]
 [ext_resource type="Texture2D" uid="uid://dacnbu6rd5icf" path="res://sprites/TamanhoTela/Explosao/explosãoAsteroide/explosion_01.png" id="2_mta4p"]
 [ext_resource type="Texture2D" uid="uid://cy2u6g5h0n6ut" path="res://sprites/TamanhoTela/Explosao/explosãoAsteroide/explosion_02.png" id="3_f5c13"]
 [ext_resource type="Texture2D" uid="uid://che17yuwi68ty" path="res://sprites/TamanhoTela/Explosao/explosãoAsteroide/explosion_03.png" id="4_0xqce"]

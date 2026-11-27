@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c0gp11ghoa8qu"]
 
-[ext_resource type="Script" uid="uid://c757mb2i1cg6g" path="res://scripts/asteroids.gd" id="1_vr3dk"]
+[ext_resource type="Script" uid="uid://c757mb2i1cg6g" path="res://scripts/animacoes_gd/asteroids.gd" id="1_vr3dk"]
 [ext_resource type="Texture2D" uid="uid://baucsnb11lv1l" path="res://sprites/TamanhoTela/Asteroids/asteroid_rocha_1.png" id="5_qi1la"]
 [ext_resource type="Texture2D" uid="uid://csqj3r2q365dd" path="res://sprites/TamanhoTela/Asteroids/asteroid_rocha_2.png" id="6_5h54p"]
 [ext_resource type="Texture2D" uid="uid://cjd6d1tiw8yqu" path="res://sprites/TamanhoTela/Asteroids/asteroid_rocha_3.png" id="7_fpqlr"]

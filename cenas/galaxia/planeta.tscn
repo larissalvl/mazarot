@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dkn6ys530xklu"]
 
-[ext_resource type="Script" uid="uid://cs87kk85b4v8k" path="res://scripts/planeta.gd" id="1_n1ygx"]
+[ext_resource type="Script" uid="uid://cs87kk85b4v8k" path="res://scripts/areas_do_jogo/planeta.gd" id="1_n1ygx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_es2mj"]
 radius = 108.55971

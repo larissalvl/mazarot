@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bj8nq4pgr5qyx"]
 
-[ext_resource type="Script" uid="uid://ceex2mjxwyqdu" path="res://scripts/explosao_nave.gd" id="1_qcdy2"]
+[ext_resource type="Script" uid="uid://ceex2mjxwyqdu" path="res://scripts/animacoes_gd/explosao_nave.gd" id="1_qcdy2"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ipkkl"]
 animations = [{

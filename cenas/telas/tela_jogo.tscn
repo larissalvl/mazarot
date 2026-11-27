@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bfjatdruetlo8"]
 
-[ext_resource type="Script" uid="uid://brkl0i7elmwkj" path="res://scripts/tela_jogo.gd" id="1_h63c5"]
+[ext_resource type="Script" uid="uid://brkl0i7elmwkj" path="res://scripts/telas_gd/tela_jogo.gd" id="1_h63c5"]
 [ext_resource type="PackedScene" uid="uid://cvpxexmwnwpjf" path="res://cenas/fundo.tscn" id="2_6ncso"]
 [ext_resource type="PackedScene" uid="uid://dkn6ys530xklu" path="res://cenas/galaxia/planeta.tscn" id="3_eymsx"]
 [ext_resource type="Texture2D" uid="uid://bo838wrimpr67" path="res://sprites/MiniMapa/PlanetasMinimapa/TerraMinimapa.png" id="4_wulmy"]
