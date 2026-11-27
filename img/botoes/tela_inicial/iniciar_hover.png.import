@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dwue2eldb6vyn"
-path="res://.godot/imported/sair_hover.png-0bbd55c92415a790870ddbf2abb5e8a1.ctex"
+uid="uid://gufbkp7fekr7"
+path="res://.godot/imported/iniciar_hover.png-0ab5666d09f781be700be03722911449.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://botoes/sair_hover.png"
-dest_files=["res://.godot/imported/sair_hover.png-0bbd55c92415a790870ddbf2abb5e8a1.ctex"]
+source_file="res://img/botoes/tela_inicial/iniciar_hover.png"
+dest_files=["res://.godot/imported/iniciar_hover.png-0ab5666d09f781be700be03722911449.ctex"]
 
 [params]
 

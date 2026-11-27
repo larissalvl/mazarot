@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3lba335qjlhk"
-path="res://.godot/imported/sair_pressed.png-a588fda60a27597b4f30b1790bfb253f.ctex"
+uid="uid://chqwebc5tvhsw"
+path="res://.godot/imported/BotaoHistorico.png-f988a22537fece159ec49f28847263b2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://botoes/sair_pressed.png"
-dest_files=["res://.godot/imported/sair_pressed.png-a588fda60a27597b4f30b1790bfb253f.ctex"]
+source_file="res://img/botoes/BotaoHistorico.png"
+dest_files=["res://.godot/imported/BotaoHistorico.png-f988a22537fece159ec49f28847263b2.ctex"]
 
 [params]
 

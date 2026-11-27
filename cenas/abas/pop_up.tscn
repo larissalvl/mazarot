@@ -2,7 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://b2gfale6q70kd" path="res://fontes/Geist_Pixel/GeistPixel-Regular-VariableFont_ELSH.ttf" id="1_qe6rv"]
 [ext_resource type="Script" uid="uid://tmhib8pakbkt" path="res://scripts/pop_up.gd" id="1_ridsb"]
-[ext_resource type="Texture2D" uid="uid://ibgdp54cdmqg" path="res://img/logo Mazarot.png" id="3_dt42r"]
+[ext_resource type="Texture2D" uid="uid://ibgdp54cdmqg" path="res://img/logo/logo Mazarot.png" id="3_dt42r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jxgt8"]
 bg_color = Color(0.0059146527, 0.015706249, 0.027312312, 1)
@@ -38,12 +38,25 @@ border_width_bottom = 1
 border_color = Color(0.30980393, 0.81960785, 0.8509804, 1)
 border_blend = true
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qffte"]
+content_margin_left = 8.0
+content_margin_top = 1.0
+content_margin_right = 8.0
+content_margin_bottom = 1.0
+bg_color = Color(0, 0.3019608, 0.3764706, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8042995, 0.971091, 0.9812444, 1)
+border_blend = true
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wi5jm"]
 content_margin_left = 8.0
 content_margin_top = 1.0
 content_margin_right = 8.0
 content_margin_bottom = 1.0
-bg_color = Color(1.2754649e-06, 0.3585507, 0.43981478, 1)
+bg_color = Color(0, 0.35686275, 0.4392157, 1)
 border_width_left = 1
 border_width_top = 1
 border_width_right = 1
@@ -81,24 +94,24 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_jxgt8")
 
-[node name="Estrutura" type="VBoxContainer" parent="Control/CaixaMsg" unique_id=1054328765]
+[node name="EstruturaTopo" type="VBoxContainer" parent="Control/CaixaMsg" unique_id=1054328765]
 layout_mode = 2
 theme_override_constants/separation = 0
 
-[node name="BarraTitulo" type="PanelContainer" parent="Control/CaixaMsg/Estrutura" unique_id=1263034929]
+[node name="BarraTitulo" type="PanelContainer" parent="Control/CaixaMsg/EstruturaTopo" unique_id=1263034929]
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_fy1y3")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Control/CaixaMsg/Estrutura/BarraTitulo" unique_id=1221806711]
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/CaixaMsg/EstruturaTopo/BarraTitulo" unique_id=1221806711]
 layout_mode = 2
 
-[node name="LabelTitulo" type="Label" parent="Control/CaixaMsg/Estrutura/BarraTitulo/HBoxContainer" unique_id=1576861737]
+[node name="LabelTitulo" type="Label" parent="Control/CaixaMsg/EstruturaTopo/BarraTitulo/HBoxContainer" unique_id=1576861737]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_qe6rv")
 text = "//Sinal recebido"
 
-[node name="LogoMazarot" type="Sprite2D" parent="Control/CaixaMsg/Estrutura/BarraTitulo/HBoxContainer" unique_id=625169519]
+[node name="LogoMazarot" type="Sprite2D" parent="Control/CaixaMsg/EstruturaTopo/BarraTitulo/HBoxContainer" unique_id=625169519]
 position = Vector2(427.99994, 11.5000305)
 scale = Vector2(0.055, 0.028)
 texture = ExtResource("3_dt42r")
@@ -131,6 +144,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("1_qe6rv")
 theme_override_styles/normal = SubResource("StyleBoxFlat_qe6rv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_qffte")
 theme_override_styles/hover = SubResource("StyleBoxFlat_wi5jm")
 text = "Entendi"
 icon_alignment = 1

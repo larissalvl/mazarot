@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ibgdp54cdmqg"
-path="res://.godot/imported/logo Mazarot.png-d4555c2998217a7982cb9a431ee5d01e.ctex"
+uid="uid://cholur3l6c78c"
+path="res://.godot/imported/sair_normal.png-9aedcaecd63824995445aa1cf9d72f1f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://img/logo Mazarot.png"
-dest_files=["res://.godot/imported/logo Mazarot.png-d4555c2998217a7982cb9a431ee5d01e.ctex"]
+source_file="res://img/botoes/tela_inicial/sair_normal.png"
+dest_files=["res://.godot/imported/sair_normal.png-9aedcaecd63824995445aa1cf9d72f1f.ctex"]
 
 [params]
 

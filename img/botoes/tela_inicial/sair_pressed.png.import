@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://behenb4s1opfo"
-path="res://.godot/imported/iniciar_pressed.png-a9387b42b2cf9c8cab6bc89104bb35d5.ctex"
+uid="uid://c3lba335qjlhk"
+path="res://.godot/imported/sair_pressed.png-a41bc9a74854d537e008bb34b4e67c92.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://botoes/iniciar_pressed.png"
-dest_files=["res://.godot/imported/iniciar_pressed.png-a9387b42b2cf9c8cab6bc89104bb35d5.ctex"]
+source_file="res://img/botoes/tela_inicial/sair_pressed.png"
+dest_files=["res://.godot/imported/sair_pressed.png-a41bc9a74854d537e008bb34b4e67c92.ctex"]
 
 [params]
 

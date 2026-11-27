@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://b3h8jm6rrlj43" path="res://cenas/HUD/minimapa.tscn" id="21_4k0du"]
 [ext_resource type="PackedScene" uid="uid://c1ej2yb2icocw" path="res://cenas/galaxia/sol.tscn" id="22_tg6sb"]
 [ext_resource type="PackedScene" uid="uid://hv24mqp431yn" path="res://cenas/HUD/vida.tscn" id="23_jx5fk"]
+[ext_resource type="PackedScene" uid="uid://bvbh31tdmy88g" path="res://cenas/abas/historico.tscn" id="24_6ncso"]
 
 [node name="jogo" type="Node2D" unique_id=2069730291]
 script = ExtResource("1_h63c5")
@@ -113,5 +114,7 @@ position = Vector2(-9122, -89)
 [node name="Timer" type="Timer" parent="." unique_id=393277726]
 wait_time = 0.5
 autostart = true
+
+[node name="historico" parent="." unique_id=1983020716 instance=ExtResource("24_6ncso")]
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

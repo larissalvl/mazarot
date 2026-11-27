@@ -5,7 +5,7 @@ extends Area2D
 var descoberto := false
 
 @onready var nave = get_tree().get_first_node_in_group("nave")
-var molde_cena_popup := preload("res://cenas/pop_up.tscn")
+var molde_cena_popup := preload("res://cenas/abas/pop_up.tscn")
 
 #Configurações das dicas:
 var ja_viu_dica := false
@@ -31,3 +31,4 @@ func _on_body_entered(body: Node2D) -> void:
 			popup.estabelecer_msg(mensagem)
 			popup.estabelecer_texto_botao(btn)
 			ja_viu_dica = true
+			EstadoJogo.registrar_msg(titulo, mensagem)
