@@ -95,7 +95,7 @@ func receber_dano(dano, causa := "asteroide"):
 	vida_mudou.emit()
 	if vida_atual <= 0:
 		vivo = false
-		EstadoJogo.causa_morte = causa
+		EstadoJogo.causa_telafinal = causa
 		morrer()
 
 #função que recarrega a cena quando a nave morre
@@ -106,7 +106,19 @@ func morrer():
 	visible = false
 	$CollisionShape2D.set_deferred("disabled", true)
 	await explosao.tree_exited
-	get_tree().change_scene_to_file("res://cenas/telas/tela_gameover.tscn")
+	get_tree().change_scene_to_file("res://cenas/telas/tela_final.tscn")
+
+func vencer():
+	if not vivo:
+		return
+	vivo = false
+	$CollisionShape2D.set_deferred("disabled", true)
+	Audio.parar_timer()
+	Audio.tocar_vitoria()
+	var tween = create_tween()
+	tween.tween_property(self, "modulate:a", 0.0, 2.5)
+	await tween.finished
+	get_tree().change_scene_to_file("res://cenas/telas/tela_final.tscn")
 
 func balancar():
 	var tween = create_tween()

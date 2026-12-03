@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://b3h8jm6rrlj43" path="res://cenas/HUD/minimapa.tscn" id="21_4k0du"]
 [ext_resource type="PackedScene" uid="uid://c1ej2yb2icocw" path="res://cenas/galaxia/sol.tscn" id="22_tg6sb"]
 [ext_resource type="PackedScene" uid="uid://hv24mqp431yn" path="res://cenas/HUD/vida.tscn" id="23_jx5fk"]
+[ext_resource type="PackedScene" uid="uid://cihhri0itt0ry" path="res://cenas/galaxia/buraco_minhoca.tscn" id="23_wulmy"]
 [ext_resource type="PackedScene" uid="uid://bvbh31tdmy88g" path="res://cenas/abas/historico.tscn" id="24_6ncso"]
 [ext_resource type="PackedScene" uid="uid://tdmxj6hfsjut" path="res://cenas/HUD/relogio.tscn" id="24_eymsx"]
 
@@ -35,7 +36,7 @@ script = ExtResource("1_h63c5")
 position = Vector2(465.99997, 440)
 icone_planeta_minimapa = ExtResource("4_wulmy")
 planeta_jogo = ExtResource("5_jce8d")
-is_earth = true
+ocultar_popup = true
 
 [node name="Mars" parent="." unique_id=879625477 instance=ExtResource("3_eymsx")]
 position = Vector2(1702, -1060)
@@ -88,7 +89,7 @@ scale = Vector2(5.174, 5.174)
 icone_planeta_minimapa = ExtResource("16_eic1c")
 planeta_jogo = ExtResource("17_5jhd3")
 titulo = "Urano: O Gigante Deitado"
-mensagem = "Urano gira deitado, com o eixo inclinado cerca de 98°, e tem a atmosfera mais fria já registrada entre os planetas: perto de −224 °C. Decodifiquei o fim do sinal: \"...que se abre onde a luz do Sol já é quase uma lembrança.\" A saída não está aqui, e sim junto ao irmão azul-profundo, aquele cuja existência foi calculada no papel antes de ser avistado, e onde os ventos passam de 2.000 km/h. A passagem se abre um passo à esquerda de sua sombra."
+mensagem = "Urano gira deitado, com o eixo inclinado cerca de 98°, e tem a atmosfera mais fria já registrada entre os planetas: perto de −224 °C. Decodifiquei o fim do sinal: \"...que se abre onde a luz do Sol já é quase uma lembrança.\" A saída não está aqui, e sim junto ao irmão azul-profundo, aquele cuja existência foi calculada no papel antes de ser avistado, e onde os ventos passam de 2.000 km/h. A passagem se abre um passo à direita de sua sombra."
 btn = "Entendido"
 
 [node name="Netuno" parent="." unique_id=1845095084 instance=ExtResource("3_eymsx")]
@@ -96,6 +97,7 @@ position = Vector2(77329, 43667)
 scale = Vector2(5.018, 5.018)
 icone_planeta_minimapa = ExtResource("18_6x0ip")
 planeta_jogo = ExtResource("19_5t5hf")
+ocultar_popup = true
 
 [node name="Ship" parent="." unique_id=639437660 instance=ExtResource("20_w2820")]
 position = Vector2(460, 336)
@@ -109,6 +111,9 @@ layer = 10
 
 [node name="sol" parent="." unique_id=1533556478 groups=["sol"] instance=ExtResource("22_tg6sb")]
 position = Vector2(-9122, -89)
+
+[node name="buracoMinhoca" parent="." unique_id=966356226 instance=ExtResource("23_wulmy")]
+position = Vector2(80079, 43744)
 
 [node name="vidaHUD" parent="." unique_id=573314424 instance=ExtResource("23_jx5fk")]
 

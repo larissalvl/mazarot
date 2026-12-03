@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cihhri0itt0ry"]
+
+[ext_resource type="Script" uid="uid://cg63hm8la1yp" path="res://scripts/areas_do_jogo/buraco_minhoca.gd" id="1_3hp0b"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gxb6x"]
+radius = 200.0
+
+[sub_resource type="Gradient" id="Gradient_jk536"]
+colors = PackedColorArray(0.65882355, 0.9411765, 1, 1, 0.5019608, 0, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_es2mj"]
+gradient = SubResource("Gradient_jk536")
+width = 512
+height = 512
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_es2mj"]
+radius = 1121.3104
+
+[node name="buracoMinhoca" type="Node2D" unique_id=966356226 groups=["buraco"]]
+script = ExtResource("1_3hp0b")
+
+[node name="nucleo" type="Area2D" parent="." unique_id=692327517]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nucleo" unique_id=508921270]
+shape = SubResource("CircleShape2D_gxb6x")
+
+[node name="imagem" type="Sprite2D" parent="." unique_id=626404296]
+scale = Vector2(4, 4)
+texture = SubResource("GradientTexture2D_es2mj")
+
+[node name="zonaEfeito" type="Area2D" parent="." unique_id=1759355055]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="zonaEfeito" unique_id=389101107]
+shape = SubResource("CircleShape2D_es2mj")
+
+[node name="filtroRoxo" type="CanvasLayer" parent="." unique_id=1109049327]
+
+[node name="cor" type="ColorRect" parent="filtroRoxo" unique_id=1050127731]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.5019608, 0, 1, 0)

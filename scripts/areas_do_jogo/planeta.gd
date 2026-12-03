@@ -9,18 +9,18 @@ var molde_cena_popup := preload("res://cenas/abas/pop_up.tscn")
 
 #Configurações das dicas:
 var ja_viu_dica := false
-@export var is_earth: bool
+@export var ocultar_popup: bool
 @export var titulo: String
 @export var mensagem: String
 @export var btn: String
 
 func _ready():
 	$Planeta.texture = planeta_jogo
-	if is_earth:
+	if ocultar_popup:
 		descoberto = true
 
 func _on_body_entered(_body: Node2D) -> void:
-	if is_earth:
+	if ocultar_popup:
 		return
 	else:
 		if not ja_viu_dica:

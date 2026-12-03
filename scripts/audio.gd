@@ -20,3 +20,6 @@ func tocar_timer():
 
 func parar_timer():
 	$SfxTimer.stop()
+
+func tocar_vitoria():
+	$SfxVitoria.play()

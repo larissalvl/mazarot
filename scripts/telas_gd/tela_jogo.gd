@@ -20,12 +20,15 @@ Meus registros indicam que essa saída existe, mas ela só se revela a quem segu
 		EstadoJogo.ja_viu_intro = true
 
 func criar_asteroide():
+	var nave = get_tree().get_first_node_in_group("nave")
+	var buraco = get_tree().get_first_node_in_group("buraco")
+	if buraco != null and nave.global_position.distance_to(buraco.global_position) < 3000.0:
+		return
 	var asteroide = molde_asteroide.instantiate()
 	var angulo = randf_range(0.0, TAU)
 	var direcao = Vector2.from_angle(angulo)
 	var raio = 700.0
-	var nave = get_tree().get_first_node_in_group("nave")
-	asteroide.position = nave.position + direcao * raio	
+	asteroide.position = nave.position + direcao * raio
 	add_child(asteroide)
 
 func _on_timer_timeout() -> void:

@@ -9,6 +9,7 @@ var cena_explosao_asteroide = preload("res://cenas/animacoes/explosao_asteroide.
 
 @onready var sol = get_tree().get_first_node_in_group("sol")
 @onready var nave = get_tree().get_first_node_in_group("nave")
+@onready var buraco = get_tree().get_first_node_in_group("buraco")
 
 var atingido := false
 
@@ -24,6 +25,9 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	position += direcao * velocidade * delta
+	if buraco != null and position.distance_to(buraco.position) < 3000.0:
+		queue_free()
+		return
 	if position.distance_to(sol.position) < 2000.0 or position.distance_to(nave.position) > 1500.0:
 		queue_free()
 

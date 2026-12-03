@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://djevpe5d3ixb3"]
 
-[ext_resource type="Script" uid="uid://cvfw14lopkcgs" path="res://scripts/telas_gd/tela_gameover.gd" id="1_f3mva"]
-[ext_resource type="PackedScene" uid="uid://cvpxexmwnwpjf" path="res://cenas/fundo.tscn" id="2_8th4w"]
-[ext_resource type="FontFile" uid="uid://clssf5nwpl6rq" path="res://fontes/Drumnik/Commercial/Web/WOFF2/Drumnik-Clean.woff2" id="3_bpk57"]
-[ext_resource type="FontFile" uid="uid://b2gfale6q70kd" path="res://fontes/Geist_Pixel/GeistPixel-Regular-VariableFont_ELSH.ttf" id="4_br7v4"]
-[ext_resource type="Texture2D" uid="uid://bpbyhxx8kbd8f" path="res://img/botoes/tela_final/jogar_novamente.png" id="5_vmeh5"]
-[ext_resource type="Texture2D" uid="uid://tj7q7p38fyne" path="res://img/botoes/tela_final/jogar_novamente_pressed.png" id="6_i6pda"]
-[ext_resource type="Texture2D" uid="uid://cs1qaw2qw0xe8" path="res://img/botoes/tela_final/jogar_novamente_hover.png" id="7_1c6x0"]
-[ext_resource type="Texture2D" uid="uid://cholur3l6c78c" path="res://img/botoes/tela_inicial/sair_normal.png" id="8_x4xwi"]
-[ext_resource type="Texture2D" uid="uid://c3lba335qjlhk" path="res://img/botoes/tela_inicial/sair_pressed.png" id="9_ck1hk"]
-[ext_resource type="Texture2D" uid="uid://dwue2eldb6vyn" path="res://img/botoes/tela_inicial/sair_hover.png" id="10_pcsy7"]
+[ext_resource type="Script" uid="uid://cvfw14lopkcgs" path="res://scripts/telas_gd/tela_final.gd" id="1_cxu4o"]
+[ext_resource type="PackedScene" uid="uid://cvpxexmwnwpjf" path="res://cenas/fundo.tscn" id="2_awy1q"]
+[ext_resource type="FontFile" uid="uid://clssf5nwpl6rq" path="res://fontes/Drumnik/Commercial/Web/WOFF2/Drumnik-Clean.woff2" id="3_kp0es"]
+[ext_resource type="FontFile" uid="uid://b2gfale6q70kd" path="res://fontes/Geist_Pixel/GeistPixel-Regular-VariableFont_ELSH.ttf" id="4_dknyh"]
+[ext_resource type="Texture2D" uid="uid://bpbyhxx8kbd8f" path="res://img/botoes/tela_final/jogar_novamente.png" id="5_3r2d7"]
+[ext_resource type="Texture2D" uid="uid://tj7q7p38fyne" path="res://img/botoes/tela_final/jogar_novamente_pressed.png" id="6_t6gss"]
+[ext_resource type="Texture2D" uid="uid://cs1qaw2qw0xe8" path="res://img/botoes/tela_final/jogar_novamente_hover.png" id="7_8r2gc"]
+[ext_resource type="Texture2D" uid="uid://cholur3l6c78c" path="res://img/botoes/tela_inicial/sair_normal.png" id="8_ddtye"]
+[ext_resource type="Texture2D" uid="uid://c3lba335qjlhk" path="res://img/botoes/tela_inicial/sair_pressed.png" id="9_8x6rm"]
+[ext_resource type="Texture2D" uid="uid://dwue2eldb6vyn" path="res://img/botoes/tela_inicial/sair_hover.png" id="10_6qbnf"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_qwsa2"]
 font_size = 280
@@ -23,9 +23,9 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_f3mva")
+script = ExtResource("1_cxu4o")
 
-[node name="fundo" parent="." unique_id=1729519060 instance=ExtResource("2_8th4w")]
+[node name="fundo" parent="." unique_id=1729519060 instance=ExtResource("2_awy1q")]
 
 [node name="Titulo" type="Label" parent="." unique_id=1802936133]
 layout_mode = 1
@@ -37,7 +37,7 @@ offset_top = 34.0
 offset_right = 261.5
 offset_bottom = 300.0
 grow_horizontal = 2
-theme_override_fonts/font = ExtResource("3_bpk57")
+theme_override_fonts/font = ExtResource("3_kp0es")
 theme_override_font_sizes/font_size = 80
 text = "Game Over"
 label_settings = SubResource("LabelSettings_qwsa2")
@@ -58,7 +58,7 @@ offset_right = 230.0
 offset_bottom = 52.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_br7v4")
+theme_override_fonts/font = ExtResource("4_dknyh")
 text = "Mensagem"
 label_settings = SubResource("LabelSettings_1yqd0")
 horizontal_alignment = 1
@@ -79,9 +79,9 @@ custom_minimum_size = Vector2(600, 160)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = ExtResource("5_vmeh5")
-texture_pressed = ExtResource("6_i6pda")
-texture_hover = ExtResource("7_1c6x0")
+texture_normal = ExtResource("5_3r2d7")
+texture_pressed = ExtResource("6_t6gss")
+texture_hover = ExtResource("7_8r2gc")
 ignore_texture_size = true
 stretch_mode = 5
 
@@ -90,9 +90,9 @@ custom_minimum_size = Vector2(600, 160)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = ExtResource("8_x4xwi")
-texture_pressed = ExtResource("9_ck1hk")
-texture_hover = ExtResource("10_pcsy7")
+texture_normal = ExtResource("8_ddtye")
+texture_pressed = ExtResource("9_8x6rm")
+texture_hover = ExtResource("10_6qbnf")
 ignore_texture_size = true
 stretch_mode = 5
 
