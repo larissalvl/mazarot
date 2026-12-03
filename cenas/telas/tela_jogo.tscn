@@ -24,6 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://c1ej2yb2icocw" path="res://cenas/galaxia/sol.tscn" id="22_tg6sb"]
 [ext_resource type="PackedScene" uid="uid://hv24mqp431yn" path="res://cenas/HUD/vida.tscn" id="23_jx5fk"]
 [ext_resource type="PackedScene" uid="uid://bvbh31tdmy88g" path="res://cenas/abas/historico.tscn" id="24_6ncso"]
+[ext_resource type="PackedScene" uid="uid://tdmxj6hfsjut" path="res://cenas/HUD/relogio.tscn" id="24_eymsx"]
 
 [node name="jogo" type="Node2D" unique_id=2069730291]
 script = ExtResource("1_h63c5")
@@ -110,6 +111,8 @@ layer = 10
 position = Vector2(-9122, -89)
 
 [node name="vidaHUD" parent="." unique_id=573314424 instance=ExtResource("23_jx5fk")]
+
+[node name="relogioHUD" parent="." unique_id=1136647241 instance=ExtResource("24_eymsx")]
 
 [node name="Timer" type="Timer" parent="." unique_id=393277726]
 wait_time = 0.5

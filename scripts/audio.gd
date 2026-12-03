@@ -14,3 +14,9 @@ func tocar_explosao_asteroide():
 
 func tocar_tiro():
 	$SfxTiro.play()
+
+func tocar_timer():
+	$SfxTimer.play()
+
+func parar_timer():
+	$SfxTimer.stop()

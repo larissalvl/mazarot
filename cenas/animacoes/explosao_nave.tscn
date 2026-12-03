@@ -1,57 +1,73 @@
 [gd_scene format=3 uid="uid://bj8nq4pgr5qyx"]
 
 [ext_resource type="Script" uid="uid://ceex2mjxwyqdu" path="res://scripts/animacoes_gd/explosao_nave.gd" id="1_qcdy2"]
+[ext_resource type="Texture2D" uid="uid://cep0xbp1c2pdg" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_01.png" id="2_7rsey"]
+[ext_resource type="Texture2D" uid="uid://c1qab1qc1seec" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_02.png" id="3_abpe0"]
+[ext_resource type="Texture2D" uid="uid://g08wg3hw3fe" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_03.png" id="4_w4f68"]
+[ext_resource type="Texture2D" uid="uid://bv4yq78iy1kl2" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_04.png" id="5_6oihd"]
+[ext_resource type="Texture2D" uid="uid://ctb5q3nmahesn" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_05.png" id="6_1q8up"]
+[ext_resource type="Texture2D" uid="uid://bl6xtw00y6k6o" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_06.png" id="7_60i0w"]
+[ext_resource type="Texture2D" uid="uid://dku0wwgq4jdeb" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_07.png" id="8_a48we"]
+[ext_resource type="Texture2D" uid="uid://csyxx23bj7sq0" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_08.png" id="9_fotpt"]
+[ext_resource type="Texture2D" uid="uid://jcs8ntegsokc" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_09.png" id="10_oymdh"]
+[ext_resource type="Texture2D" uid="uid://bxt5krbfee822" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_10.png" id="11_naaoh"]
+[ext_resource type="Texture2D" uid="uid://sov1s5potbdt" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_11.png" id="12_b4gxk"]
+[ext_resource type="Texture2D" uid="uid://cxggkdeaym0rb" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_12.png" id="13_tiuuv"]
+[ext_resource type="Texture2D" uid="uid://b80hrgkmoub10" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_13.png" id="14_1416k"]
+[ext_resource type="Texture2D" uid="uid://dohxt31gua63p" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_14.png" id="15_flhoq"]
+[ext_resource type="Texture2D" uid="uid://djny5dwooqydx" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_15.png" id="16_fn0v3"]
+[ext_resource type="Texture2D" uid="uid://deoa2w5lighpo" path="res://sprites/TamanhoTela/Explosao/explosãoNave/explosion_16.png" id="17_w4p1h"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ipkkl"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("2_7rsey")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("3_abpe0")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("4_w4f68")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("5_6oihd")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("6_1q8up")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("7_60i0w")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("8_a48we")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("9_fotpt")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("10_oymdh")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("11_naaoh")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("12_b4gxk")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("13_tiuuv")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("14_1416k")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("15_flhoq")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("16_fn0v3")
 }, {
 "duration": 1.0,
-"texture": null
+"texture": ExtResource("17_w4p1h")
 }],
 "loop": 0,
 "name": &"explosao",
@@ -65,6 +81,5 @@ script = ExtResource("1_qcdy2")
 scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_ipkkl")
 animation = &"explosao"
-frame = 3
 
 [connection signal="animation_finished" from="SpritesExplosao" to="." method="_on_sprites_explosao_animation_finished"]

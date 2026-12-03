@@ -87,7 +87,7 @@ func atirar():
 		bala.global_rotation = global_rotation
 
 #função que diminui a vida
-func receber_dano(dano):
+func receber_dano(dano, causa := "asteroide"):
 	if not vivo:
 		return
 	vida_atual -= dano
@@ -95,6 +95,7 @@ func receber_dano(dano):
 	vida_mudou.emit()
 	if vida_atual <= 0:
 		vivo = false
+		EstadoJogo.causa_morte = causa
 		morrer()
 
 #função que recarrega a cena quando a nave morre

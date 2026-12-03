@@ -17,7 +17,7 @@ func _process(delta: float) -> void:
 		var calor_atual = clamp(formula_calor, calor_normal, calor_mortal)
 		filtro.color.a = calor_atual
 		var dano_atual = ((dano_maximo*calor_atual)/calor_mortal) * delta
-		nave.receber_dano(dano_atual)
+		nave.receber_dano(dano_atual, "sol")
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("nave"):

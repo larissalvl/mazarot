@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://tdmxj6hfsjut"]
+
+[ext_resource type="Script" uid="uid://fqlto7yj7l4f" path="res://scripts/HUD_gd/relogio.gd" id="1_8tod7"]
+[ext_resource type="FontFile" uid="uid://b2gfale6q70kd" path="res://fontes/Geist_Pixel/GeistPixel-Regular-VariableFont_ELSH.ttf" id="2_yjlpg"]
+
+[node name="relogioHUD" type="CanvasLayer" unique_id=1136647241]
+layer = 10
+script = ExtResource("1_8tod7")
+
+[node name="labelTempo" type="Label" parent="." unique_id=617403770]
+offset_left = 22.0
+offset_top = 60.0
+offset_right = 64.0
+offset_bottom = 83.0
+scale = Vector2(1.5, 1.5)
+theme_override_fonts/font = ExtResource("2_yjlpg")
+text = "10:00"

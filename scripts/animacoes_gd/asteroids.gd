@@ -31,7 +31,7 @@ func _process(delta: float) -> void:
 func _on_body_entered(_body: Node2D) -> void:
 	Audio.tocar_batida()
 	nave.balancar()
-	nave.receber_dano(50)
+	nave.receber_dano(50, "asteroide")
 	queue_free()
 
 
