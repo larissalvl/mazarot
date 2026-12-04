@@ -5,9 +5,10 @@ const ESCALA = 0.1
 
 @export var icone_nave_minimapa: Texture2D
 @export var tamanho_icones := Vector2(22.0, 22.0)
-var metade_icones = tamanho_icones/2
+#@onready: calcula depois que o valor do Inspetor já foi aplicado
+@onready var metade_icones = tamanho_icones/2
 
-func _process(delta):
+func _process(_delta):
 	queue_redraw()
 
 func _draw():
@@ -31,7 +32,7 @@ func _draw():
 			draw_circle(centro + distancia_naveplaneta_minimapa, metade_icones.x, Color(0.0, 0.208, 0.584, 0.255))
 		else:
 			draw_texture_rect(planeta.icone_planeta_minimapa, desenho_planeta, false)
-	
+
 	draw_set_transform(centro, nave.rotation, Vector2.ONE)
 	var desenho_nave:= Rect2(-metade_icones, tamanho_icones)
 	draw_texture_rect(icone_nave_minimapa, desenho_nave, false)

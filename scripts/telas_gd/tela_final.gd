@@ -14,12 +14,19 @@ func _ready() -> void:
 	Audio.parar_timer()
 	mensagem.text = mensagens.get(EstadoJogo.causa_telafinal, "A missão fracassou.")
 	if EstadoJogo.causa_telafinal == "vitoria":
-		$Titulo.text = "Vitória!"
+		titulo.text = "Vitória!"
 
 func _on_botao_jogar_novamente_pressed() -> void:
+	Audio.parar_vitoria()
+	#partida nova começa com o histórico limpo (a intro é registrada de novo pela tela_jogo)
+	EstadoJogo.historico.clear()
 	Audio.tocar_clique()
 	get_tree().change_scene_to_file("res://cenas/telas/tela_jogo.tscn")
 
 
 func _on_botao_sair_pressed() -> void:
+	Audio.parar_vitoria()
+	Audio.tocar_clique()
+	#espera um pouquinho para o clique ser ouvido antes de fechar
+	await get_tree().create_timer(0.2).timeout
 	get_tree().quit()

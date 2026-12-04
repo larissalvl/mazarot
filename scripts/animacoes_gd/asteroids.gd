@@ -25,14 +25,16 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	position += direcao * velocidade * delta
-	if buraco != null and position.distance_to(buraco.position) < 3000.0:
+	if buraco != null and global_position.distance_to(buraco.global_position) < 3000.0:
 		queue_free()
 		return
 	if position.distance_to(sol.position) < 2000.0 or position.distance_to(nave.position) > 1500.0:
 		queue_free()
 
 
-func _on_body_entered(_body: Node2D) -> void:
+func _on_body_entered(body: Node2D) -> void:
+	if not body.is_in_group("nave"):
+		return
 	Audio.tocar_batida()
 	nave.balancar()
 	nave.receber_dano(50, "asteroide")

@@ -1,5 +1,9 @@
 extends Node
 
+func _ready():
+	#o Audio roda mesmo pausado, mas o tique-taque deve parar junto com o jogo (ex.: pop-up aberto)
+	$SfxTimer.process_mode = Node.PROCESS_MODE_PAUSABLE
+
 func tocar_clique():
 	$SfxClique.play()
 
@@ -23,3 +27,6 @@ func parar_timer():
 
 func tocar_vitoria():
 	$SfxVitoria.play()
+
+func parar_vitoria():
+	$SfxVitoria.stop()

@@ -3,7 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://cvpxexmwnwpjf" path="res://cenas/fundo.tscn" id="1_n5k85"]
 [ext_resource type="Script" uid="uid://ce272tvbur00j" path="res://scripts/telas_gd/tela_inicio.gd" id="1_riues"]
 [ext_resource type="FontFile" uid="uid://clssf5nwpl6rq" path="res://fontes/Drumnik/Commercial/Web/WOFF2/Drumnik-Clean.woff2" id="2_7l52t"]
+[ext_resource type="Texture2D" uid="uid://behenb4s1opfo" path="res://img/botoes/tela_inicial/iniciar_pressed.png" id="4_acagt"]
 [ext_resource type="Texture2D" uid="uid://cholur3l6c78c" path="res://img/botoes/tela_inicial/sair_normal.png" id="5_abycc"]
+[ext_resource type="Texture2D" uid="uid://gufbkp7fekr7" path="res://img/botoes/tela_inicial/iniciar_hover.png" id="5_cw28s"]
 [ext_resource type="Texture2D" uid="uid://c3lba335qjlhk" path="res://img/botoes/tela_inicial/sair_pressed.png" id="6_wrh6i"]
 [ext_resource type="Texture2D" uid="uid://dwue2eldb6vyn" path="res://img/botoes/tela_inicial/sair_hover.png" id="7_564gd"]
 
@@ -12,12 +14,6 @@ font_size = 280
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_abycc"]
 load_path = "res://.godot/imported/1.png-4ea6718f9f5c0d4fd681aab182856b54.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_iqj3r"]
-load_path = "res://.godot/imported/iniciar_pressed.png-a9387b42b2cf9c8cab6bc89104bb35d5.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_riues"]
-load_path = "res://.godot/imported/iniciar_hover.png-cb3b5cab5eef230659873a196709c886.ctex"
 
 [node name="tela_inicio" type="Control" unique_id=512303353]
 layout_mode = 3
@@ -62,8 +58,8 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = SubResource("CompressedTexture2D_abycc")
-texture_pressed = SubResource("CompressedTexture2D_iqj3r")
-texture_hover = SubResource("CompressedTexture2D_riues")
+texture_pressed = ExtResource("4_acagt")
+texture_hover = ExtResource("5_cw28s")
 ignore_texture_size = true
 stretch_mode = 5
 

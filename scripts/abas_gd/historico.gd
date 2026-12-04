@@ -1,6 +1,5 @@
 extends CanvasLayer
 
-@onready var btn_historico := %BtnHistorico
 @onready var painel := %Painel
 @onready var btn_fechar := %BtnFechar
 @onready var lista := %Lista
@@ -21,7 +20,7 @@ func atualizar_lista():
 		var titulo = Label.new()
 		titulo.text = h["titulo"]
 		titulo.add_theme_font_override("font", fonte)
-		titulo.add_theme_color_override("font_color", Color(0.0, 159.0, 193.0, 255.0))
+		titulo.add_theme_color_override("font_color", Color8(0, 159, 193))
 		var msg = Label.new()
 		msg.text = h["texto"]
 		msg.add_theme_font_override("font", fonte)

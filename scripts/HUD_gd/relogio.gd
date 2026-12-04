@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-@export var tempo_total := 1200.0
+@export var tempo_total := 600.0
 @export var tempo_alerta := 60.0
 @export var tempo_pisca := 5.0
 var tempo_restante := 0.0

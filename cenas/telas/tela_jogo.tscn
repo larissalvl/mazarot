@@ -66,7 +66,7 @@ mensagem = "A superfície de Vênus passa de 460 °C, sob nuvens de ácido sulf�
 btn = "Registrar"
 
 [node name="Jupiter" parent="." unique_id=1832130123 instance=ExtResource("3_eymsx")]
-position = Vector2(10538, 7923)
+position = Vector2(6000, 6500)
 scale = Vector2(2.911, 2.911)
 icone_planeta_minimapa = ExtResource("12_x7gs2")
 planeta_jogo = ExtResource("13_otlwo")
@@ -75,7 +75,7 @@ mensagem = "Em Júpiter, a Grande Mancha Vermelha é uma tempestade maior que a 
 btn = "Seguir rota"
 
 [node name="Saturn" parent="." unique_id=1162513828 instance=ExtResource("3_eymsx")]
-position = Vector2(6966, 26234)
+position = Vector2(4000, 17500)
 scale = Vector2(2.426, 2.426)
 icone_planeta_minimapa = ExtResource("14_x62bt")
 planeta_jogo = ExtResource("15_6u5y0")
@@ -84,7 +84,7 @@ mensagem = "Saturno tem em seu polo norte uma tempestade de seis lados, um hexá
 btn = "Decifrar"
 
 [node name="Urano" parent="." unique_id=1496094839 instance=ExtResource("3_eymsx")]
-position = Vector2(-21301, 52340)
+position = Vector2(-6000, 26000)
 scale = Vector2(5.174, 5.174)
 icone_planeta_minimapa = ExtResource("16_eic1c")
 planeta_jogo = ExtResource("17_5jhd3")
@@ -93,11 +93,14 @@ mensagem = "Urano gira deitado, com o eixo inclinado cerca de 98°, e tem a atmo
 btn = "Entendido"
 
 [node name="Netuno" parent="." unique_id=1845095084 instance=ExtResource("3_eymsx")]
-position = Vector2(77329, 43667)
+position = Vector2(6500, 32000)
 scale = Vector2(5.018, 5.018)
 icone_planeta_minimapa = ExtResource("18_6x0ip")
 planeta_jogo = ExtResource("19_5t5hf")
-ocultar_popup = true
+abre_passagem = true
+titulo = "Netuno: A Passagem Aberta"
+mensagem = "Netuno leva cerca de 165 anos terrestres para dar uma volta ao redor do Sol: desde que foi descoberto, em 1846, completou uma única órbita. Sua maior lua, Tritão, gira no sentido contrário ao do planeta, sinal de que foi capturada de outra região do espaço. O sinal está completo, e aqui ele finalmente se cumpre: detecto uma distorção gravitacional logo à direita de Netuno. A passagem se abriu. Atravesse o buraco de minhoca antes que o colapso nos alcance."
+btn = "Atravessar"
 
 [node name="Ship" parent="." unique_id=639437660 instance=ExtResource("20_w2820")]
 position = Vector2(460, 336)
@@ -113,7 +116,7 @@ layer = 10
 position = Vector2(-9122, -89)
 
 [node name="buracoMinhoca" parent="." unique_id=966356226 instance=ExtResource("23_wulmy")]
-position = Vector2(80079, 43744)
+position = Vector2(9250, 32077)
 
 [node name="vidaHUD" parent="." unique_id=573314424 instance=ExtResource("23_jx5fk")]
 

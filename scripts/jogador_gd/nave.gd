@@ -33,9 +33,6 @@ var spriteFogoAtual = spriteFogoNormal
 #nave inicia não armada
 var naveArmada := false
 
-#cria a variável global de movimento nave
-var movNave
-
 #função que roda 1 vez quando o jogo inicia
 func _ready():
 	spriteFogo.play(spriteFogoAtual)
@@ -57,10 +54,10 @@ func _process(delta):
 	if Input.is_action_pressed("paraDireita"):
 		rotation += vel_angular_atual * delta
 	if Input.is_action_pressed("paraTras"):
-		movNave = Vector2.DOWN.rotated(rotation) * vel_nave_atual
+		var movNave = Vector2.DOWN.rotated(rotation) * vel_nave_atual
 		position += movNave * delta
 	if Input.is_action_pressed("paraFrente") or Input.is_action_pressed("Acelerar"):
-		movNave = Vector2.UP.rotated(rotation) * vel_nave_atual
+		var movNave = Vector2.UP.rotated(rotation) * vel_nave_atual
 		position += movNave * delta
 	if Input.is_action_just_pressed("Armar"):
 		if not spriteNave.is_playing():
@@ -112,6 +109,7 @@ func vencer():
 	if not vivo:
 		return
 	vivo = false
+	EstadoJogo.causa_telafinal = "vitoria"
 	$CollisionShape2D.set_deferred("disabled", true)
 	Audio.parar_timer()
 	Audio.tocar_vitoria()
