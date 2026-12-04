@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c06nqjjviuqk3"
-path="res://.godot/imported/FogoRapido_6.png-37950f4cc304349ebcaae9db898ef9e8.ctex"
+path="res://.godot/imported/FogoRapido_6.png-a36ac8e4dacd2a865062c29ce538fb36.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://sprites/TamanhoTela/NaveSprites/Propulsores/FogoRapido/FogoRapido_6.png"
-dest_files=["res://.godot/imported/FogoRapido_6.png-37950f4cc304349ebcaae9db898ef9e8.ctex"]
+dest_files=["res://.godot/imported/FogoRapido_6.png-a36ac8e4dacd2a865062c29ce538fb36.ctex"]
 
 [params]
 

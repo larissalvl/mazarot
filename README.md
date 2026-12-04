@@ -87,7 +87,7 @@ O código-fonte está aberto neste repositório para quem quiser conferir: o jog
 | Som da vitória | Reversing Time / Stuck in Time | isaiah658 | CC0 | [OpenGameArt](https://opengameart.org/content/reversing-time-stuck-in-time) |
 | Relógio | Ticking clock. | bart | CC0 | [OpenGameArt](https://opengameart.org/content/ticking-clock) |
 | Explosão da nave | Chunky Explosion | Joth | CC0 | [OpenGameArt](https://opengameart.org/content/chunky-explosion) |
-| Explosão dos asteroides | Explosion somewhere far | [verificar] | [verificar licença] | [OpenGameArt](https://opengameart.org/content/explosion-somewhere-far) |
+| Explosão dos asteroides | Explosion somewhere far | pauliuw | CC0 | [OpenGameArt](https://opengameart.org/content/explosion-somewhere-far) |
 | Batida em asteroide | flash bang sound | teeeece | CC0 | [OpenGameArt](https://opengameart.org/content/flash-bang-sound) |
 | Tiro | Space Shoot Sounds (alienshoot1) | Robin Lamb | CC0 | [OpenGameArt](https://opengameart.org/content/space-shoot-sounds) |
 | Clique dos botões | Click sounds(6) | pauliuw | CC0 | [OpenGameArt](https://opengameart.org/content/click-sounds6) |
@@ -97,7 +97,7 @@ O código-fonte está aberto neste repositório para quem quiser conferir: o jog
 | Fonte | Autor | Licença | Link |
 |---|---|---|---|
 | Drumnik (não incluída no repositório) | Fontfabric | Fontfabric Free Font EULA | [Fontfabric](https://www.fontfabric.com/) |
-| Geist Pixel | Vercel | SIL Open Font License 1.1 [verificar licença] | [Vercel](https://vercel.com/font) |
+| Geist Pixel | Vercel | SIL Open Font License 1.1 (`fontes/Geist_Pixel/OFL.txt`) | [GitHub](https://github.com/vercel/geist-font) |
 
 ### Imagens
 
