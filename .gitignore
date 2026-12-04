@@ -3,3 +3,13 @@
 /android/
 
 *.tmp
+
+# sobras de arquivos compactados no Mac
+__MACOSX/
+.DS_Store
+
+# pasta onde o jogo exportado (.exe) é salvo
+/exports/
+
+# fonte Drumnik: a licença (Fontfabric FF EULA 2.2) não permite redistribuir o arquivo da fonte
+fontes/Drumnik/

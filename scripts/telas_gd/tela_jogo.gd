@@ -20,6 +20,16 @@ Meus registros indicam que essa saída existe, mas ela só se revela a quem segu
 		popup.estabelecer_texto_botao("Iniciar missão")
 		EstadoJogo.ja_viu_intro = true
 
+#Esc volta para a tela inicial (o jogo roda em tela cheia)
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		var nave = get_tree().get_first_node_in_group("nave")
+		#durante a explosão ou o fade da vitória a nave já está indo para a tela final
+		if nave == null or not nave.vivo:
+			return
+		Audio.parar_timer()
+		get_tree().change_scene_to_file("res://cenas/telas/tela_inicio.tscn")
+
 func criar_asteroide():
 	var nave = get_tree().get_first_node_in_group("nave")
 	var buraco = get_tree().get_first_node_in_group("buraco")

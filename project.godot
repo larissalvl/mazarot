@@ -13,6 +13,7 @@ config_version=5
 config/name="Mazarot"
 run/main_scene="uid://xkay6drucxv6"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://img/logo/icone_nave.png"
 
 [autoload]
 

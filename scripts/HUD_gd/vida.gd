@@ -2,9 +2,11 @@ extends CanvasLayer
 
 @onready var barra_vida = $barraVida
 @onready var nave = get_tree().get_first_node_in_group("nave")
-@onready var fill = barra_vida.get_theme_stylebox("fill")
+#cópia do estilo, para mudar a cor só desta barra (e não do recurso compartilhado)
+@onready var fill = barra_vida.get_theme_stylebox("fill").duplicate()
 
 func _ready():
+	barra_vida.add_theme_stylebox_override("fill", fill)
 	atualizar_vida()
 	nave.vida_mudou.connect(atualizar_vida)
 
