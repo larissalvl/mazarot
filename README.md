@@ -90,7 +90,7 @@ O código-fonte está aberto neste repositório para quem quiser conferir: o jog
 | Explosão dos asteroides | Explosion somewhere far | pauliuw | CC0 | [OpenGameArt](https://opengameart.org/content/explosion-somewhere-far) |
 | Batida em asteroide | flash bang sound | teeeece | CC0 | [OpenGameArt](https://opengameart.org/content/flash-bang-sound) |
 | Tiro | Space Shoot Sounds (alienshoot1) | Robin Lamb | CC0 | [OpenGameArt](https://opengameart.org/content/space-shoot-sounds) |
-| Clique dos botões | Click sounds(6) | pauliuw | CC0 | [OpenGameArt](https://opengameart.org/content/click-sounds6) |
+| Clique dos botões | click | autor desconhecido | CC0 | — |
 
 ### Fontes
 

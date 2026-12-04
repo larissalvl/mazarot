@@ -90,7 +90,7 @@ The source code is open in this repository for anyone who wants to check it: the
 | Asteroid explosion | Explosion somewhere far | pauliuw | CC0 | [OpenGameArt](https://opengameart.org/content/explosion-somewhere-far) |
 | Asteroid impact | flash bang sound | teeeece | CC0 | [OpenGameArt](https://opengameart.org/content/flash-bang-sound) |
 | Shooting | Space Shoot Sounds (alienshoot1) | Robin Lamb | CC0 | [OpenGameArt](https://opengameart.org/content/space-shoot-sounds) |
-| Button click | Click sounds(6) | pauliuw | CC0 | [OpenGameArt](https://opengameart.org/content/click-sounds6) |
+| Button click | click | unknown author | CC0 | — |
 
 ### Fonts
 
